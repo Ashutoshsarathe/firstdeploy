@@ -1,11 +1,11 @@
 import { Route, Routes } from "react-router-dom";
 
-import About from "../pages/About.jsx";
-import Home from "../pages/Home.jsx";
-import User from "../pages/User.jsx";
-import Contact from "../pages/contact.jsx";
-import Login from "../pages/Login.jsx";
-import SingleUserPage from "../pages/SingleUserPage.jsx";
+import Home from "../Pages/Home.jsx";
+import About from "../Pages/About.jsx";
+import Contact from "../Pages/Contact.jsx";
+import Login from "../Pages/Login.jsx";
+import User from "../Pages/User.jsx";
+import SingleUserPage from "../Pages/SingleUserPage.jsx";
 import NotFound from "../Pages/NotFound.jsx";
 import PrivateRoute from "../Pages/PrivateRoute.jsx";
 
